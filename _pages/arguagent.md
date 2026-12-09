@@ -31,7 +31,7 @@ ArguAgent is an AI tool developed as part of the GENIUS project. It helps studen
   <section aria-labelledby="arguagent-participate">
     <h2 id="arguagent-participate">Get involved</h2>
     <h3>Middle school students</h3>
-    <p>At ArguAgent STEM camps, students investigate a question in small groups, compare evidence, and explain their ideas. Parents and guardians are welcome to inquire about future camps.</p>
+    <p>At our free ArguAgent STEM camps, students investigate a question in small groups, compare evidence, and explain their ideas. Parents and guardians are welcome to inquire about upcoming camps.</p>
 
     <h3>Science teachers</h3>
     <p>Interested in trying ArguAgent with your students or sharing feedback on the learning activities? We welcome inquiries about classroom pilots.</p>
