@@ -6,6 +6,8 @@ author_profile: false
 ---
 
 <style>
+  html { scrollbar-gutter: stable; }
+  #main > .archive { box-sizing: border-box; float: none; width: 100%; max-width: 64rem; margin-inline: auto; padding-inline: 0; }
   .arguagent-columns { display: grid; gap: 1.5rem; }
   .arguagent-columns section { min-width: 0; }
   .arguagent-columns h2:first-child { margin-top: 0; }
