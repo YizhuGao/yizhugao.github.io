@@ -7,7 +7,13 @@ author_profile: false
 
 ArguAgent is an AI tool developed as part of the GENIUS project. It helps students work in small groups to compare evidence, explain their reasoning, and respond to one another’s ideas during STEM activities.
 
-[Watch the ArguAgent demo](https://outlookuga-my.sharepoint.com/:v:/g/personal/jk51087_uga_edu/IQDP31jZdvmeQIHwiRyZZ8APAZzjqlb2X0_ztFI00ecX4wM?e=u36WoM){: .btn .btn--primary}
+## Watch the ArguAgent demo
+
+<video controls playsinline preload="metadata" aria-label="ArguAgent demo" style="display: block; width: 100%; height: auto;">
+  <source src="https://github.com/YizhuGao/yizhugao.github.io/releases/download/arguagent-demo/animatic-v2-subtitled.1.mp4" type="video/mp4">
+</video>
+
+[Download the demo video](https://github.com/YizhuGao/yizhugao.github.io/releases/download/arguagent-demo/animatic-v2-subtitled.1.mp4)
 
 ## Classroom pilots for science teachers
 
