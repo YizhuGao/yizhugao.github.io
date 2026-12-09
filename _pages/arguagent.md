@@ -25,7 +25,7 @@ ArguAgent is an AI tool developed as part of the GENIUS project. It helps studen
     <video controls playsinline preload="metadata" aria-label="ArguAgent demo">
       <source src="https://github.com/YizhuGao/yizhugao.github.io/releases/download/arguagent-demo/animatic-v2-subtitled.1.mp4" type="video/mp4">
     </video>
-    <p>Created by Jennifer Kleiman and Zipei Zhu from UGA</p>
+    <p>Created by <a href="https://jenkleiman.com/">Jennifer Kleiman</a> and Zipei Zhu from UGA</p>
   </section>
 
   <section aria-labelledby="arguagent-participate">
