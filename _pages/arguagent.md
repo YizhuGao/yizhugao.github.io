@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: archive
 title: "ArguAgent"
 permalink: /arguagent/
 author_profile: false
@@ -29,11 +29,10 @@ ArguAgent is an AI tool developed as part of the GENIUS project. It helps studen
   <section aria-labelledby="arguagent-participate">
     <h2 id="arguagent-participate">Get involved</h2>
     <h3>Middle school students</h3>
-    <p>At ArguAgent STEM camps, students investigate a question in small groups, compare evidence, and explain their ideas. Parents and guardians can email Yizhu Gao about future camps.</p>
-    <p><a class="btn btn--primary" href="mailto:yizhu.gao@uga.edu?subject=ArguAgent%20STEM%20camps">Ask about STEM camps</a></p>
+    <p>At ArguAgent STEM camps, students investigate a question in small groups, compare evidence, and explain their ideas. Parents and guardians are welcome to inquire about future camps.</p>
 
     <h3>Science teachers</h3>
-    <p>Interested in trying ArguAgent with your students or sharing feedback on the learning activities? Email Yizhu Gao to discuss a possible classroom pilot.</p>
-    <p><a class="btn btn--primary" href="mailto:yizhu.gao@uga.edu?subject=ArguAgent%20classroom%20pilot">Ask about a classroom pilot</a></p>
+    <p>Interested in trying ArguAgent with your students or sharing feedback on the learning activities? We welcome inquiries about classroom pilots.</p>
+    <p><a class="btn btn--primary" href="mailto:yizhu.gao@uga.edu?subject=ArguAgent%20inquiry">Contact us about ArguAgent</a></p>
   </section>
 </div>
